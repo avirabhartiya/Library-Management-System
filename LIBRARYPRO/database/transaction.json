@@ -1,0 +1,47 @@
+[
+    {
+        "roll_no": "2006",
+        "bookid": "bk001",
+        "book_name": "python ",
+        "issue_date": "17-12-2026",
+        "due_date": "24-12-2026",
+        "status": "returned",
+        "returned_date": "17-12-2026"
+    },
+    {
+        "roll_no": "2009",
+        "bookid": "bk002",
+        "book_name": "basic computer",
+        "issue_date": "8-12-2026",
+        "due_date": "14-12-2026",
+        "status": "returned",
+        "returned_date": "19-12-2026",
+        "fine": 25
+    },
+    {
+        "roll_no": "2009",
+        "bookid": "bk001",
+        "book_name": "python ",
+        "issue_date": "17-12-2026",
+        "due_date": "24-12-2026",
+        "status": "returned",
+        "returned_date": "17-12-2026"
+    },
+    {
+        "roll_no": "2006",
+        "bookid": "bk005",
+        "book_name": "Principle of Management",
+        "issue_date": "17-12-2026",
+        "due_date": "24-12-2026",
+        "status": "returned",
+        "returned_date": "17-12-2026"
+    },
+    {
+        "roll_no": "2007",
+        "bookid": "bk007",
+        "book_name": "descrete",
+        "issue_date": "19-12-2026",
+        "due_date": "26-12-2026",
+        "status": "issued"
+    }
+]

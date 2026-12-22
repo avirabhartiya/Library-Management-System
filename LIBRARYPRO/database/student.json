@@ -1,0 +1,36 @@
+[
+    {
+        "Name": "Avira",
+        "email": "avira12@gmail.com",
+        "roll_no": "2009",
+        "Contact": "1234567891",
+        "password": "abb",
+        "status": "active",
+        "block_status": "unblocked"
+    },
+    {
+        "Name": "Yashi",
+        "email": "yashi23@gmail.com",
+        "roll_no": "2006",
+        "Contact": "6268326999",
+        "password": "yc23",
+        "status": "active",
+        "block_status": "blocked"
+    },
+    {
+        "Name": "Ishwar",
+        "email": "ishwar3@gmail.com",
+        "roll_no": "2007",
+        "Contact": "9343105535",
+        "password": "ij03",
+        "status": "active",
+        "block_status": "unblocked"
+    },
+    {
+        "Name": "Avin",
+        "email": "avin12@gmail.com",
+        "roll_no": "2010",
+        "Contact": "4745323212",
+        "password": "Av"
+    }
+]

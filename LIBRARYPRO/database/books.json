@@ -1,0 +1,74 @@
+[
+    {
+        "category": "programming",
+        "book_name": "python",
+        "bookid": "bk001",
+        "ISBN": "1234567891234",
+        "author": "shreeram",
+        "quantity": 3,
+        "available": 3
+    },
+    {
+        "category": "computer",
+        "book_name": "basic computer",
+        "bookid": "bk002",
+        "ISBN": "9876543219876",
+        "author": "shreer",
+        "quantity": 6,
+        "available": 2
+    },
+    {
+        "category": "physics",
+        "book_name": "Quantum physics",
+        "bookid": "bk003",
+        "ISBN": "2344568421245",
+        "author": "Enstein",
+        "quantity": 4,
+        "available": 4
+    },
+    {
+        "category": "management",
+        "book_name": "Principle of Management",
+        "bookid": "bk005",
+        "ISBN": "1234534454451",
+        "author": "Ishwar Joshi",
+        "quantity": 6,
+        "available": 6
+    },
+    {
+        "category": "programming",
+        "book_name": "java",
+        "bookid": "bk006",
+        "ISBN": "1234566744534",
+        "author": "james",
+        "quantity": 3,
+        "available": 3
+    },
+    {
+        "category": "Mathematics",
+        "book_name": "descrete",
+        "bookid": "bk007",
+        "ISBN": "9876543123456",
+        "author": "shreeram",
+        "quantity": 5,
+        "available": 4
+    },
+    {
+        "category": "Mathematics",
+        "book_name": "Integration",
+        "bookid": "bk111",
+        "ISBN": "1234567896454",
+        "author": "aryabhatt",
+        "quantity": 5,
+        "available": 5
+    },
+    {
+        "category": "management",
+        "book_name": "management information system",
+        "bookid": "bk009",
+        "ISBN": "2345678765432",
+        "author": "kenneth",
+        "quantity": 3,
+        "available": 3
+    }
+]
